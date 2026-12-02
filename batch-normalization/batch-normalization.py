@@ -1,6 +1,10 @@
 import numpy as np
+import math
 
-def batch_norm_forward(x, gamma, beta, eps=1e-5):
+def batch_norm_forward(x: list, gamma: list, beta: list, eps: float = 1e-5) -> np.ndarray:
+    """
+    Returns a NumPy array with the same shape as x.
+    """
 
     x = np.asarray(x)
     gamma = np.asarray(gamma)
